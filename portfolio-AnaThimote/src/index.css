@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #121010;
+  --color-surface: #1b1818;
+  --color-border: #2e2929;
+  --color-text: #f5f2eb;
+  --color-muted: #c2bcb2;
+  --color-accent: #c8371d;
+  --color-accent-hover: #a62b15;
+  --color-highlight: #ff6bb5;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  *:focus-visible {
+    outline: 3px solid var(--color-highlight);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
